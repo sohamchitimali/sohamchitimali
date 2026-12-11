@@ -1,0 +1,14 @@
+{
+  "name": "sohamchitimali-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Soham Chitimali",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sohamchitimali/sohamchitimali.git"
+  },
+  "scripts": {
+    "generate": "node src/index.ts"
+  }
+}

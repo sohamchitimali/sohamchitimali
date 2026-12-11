@@ -9,74 +9,93 @@ export const PROFILE_CONFIG = {
   displayName: 'Soham Chitimali',
   japaneseName: 'ソハム・チティマリ',
   sectorLabel: 'SECTOR-01 // 19.07°N 72.87°E',
-  subtitle: 'Full-Stack & AI Engineer · Systems × Anime × Clean UI',
+  subtitle: 'Full-Stack & AI Engineer · Systems',
+  exploringLine: 'EXPLORING: AI SYSTEMS · BLOCKCHAIN',
 
   /** Typed headlines cycled in the hero SVG (SMIL animation). */
   typedLines: [
     "Hi, I'm Soham Chitimali",
     'Full-Stack & AI Engineer',
     'Building Voice AI & Microservices',
-    'Clean Code · Anime · Topography',
   ],
 
-  /** Links used for the custom SVG buttons and README. */
+  /** Links used for the custom SVG tiles and README. */
   links: {
     portfolio: 'https://sohamchitimali.pages.dev',
-    resume: 'https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf',
+    resume:
+      'https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf',
     github: 'https://github.com/sohamchitimali',
     linkedin: 'https://linkedin.com/in/sohamchitimali',
+    leetcode: 'https://leetcode.com/u/sohamchitimali',
+    credly: 'https://www.credly.com/users/sohamchitimali',
     email: 'mailto:sohamchitimalipro@gmail.com',
   },
 
-  /** Featured repos rendered as 2-column HUD pin cards. */
+  /** Featured repos in exact display order. */
   featuredRepos: [
-    {
-      nameWithOwner: 'sohamchitimali/fintalk',
-      fallbackDescription:
-        'Multilingual voice-first AI financial assistant across English & 22 Indian languages (AWS Bedrock + Whisper).',
-      fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },
-    },
     {
       nameWithOwner: 'sohamchitimali/habition',
       fallbackDescription:
-        'Gamified social habit-tracking platform with Spring Boot microservices, real-time chat & Meilisearch.',
-      fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },
+        'Social habit & accountability platform with Spring Boot microservices, transactional outbox & Meilisearch.',
+      fallbackLanguage: { name: 'Java', color: '#b07219' },
     },
     {
-      nameWithOwner: 'devTejaSrinivas/mental-health-AI',
+      nameWithOwner: 'sohamchitimali/mindcare',
       fallbackDescription:
-        'KalRav — AI/NLP platform for continuous mental health monitoring, sentiment tracking & insights.',
-      fallbackLanguage: { name: 'JavaScript', color: '#f1e05a' },
+        'AI mental health tracking app with custom spaCy NER, VADER risk scoring, Gemini summaries & Convex.',
+      fallbackLanguage: { name: 'Python', color: '#3572A5' },
+    },
+    {
+      nameWithOwner: 'sohamchitimali/fintalk',
+      fallbackDescription:
+        'Voice-driven multilingual fintech AI across 23 languages using AWS Bedrock, Textract, Whisper & FastAPI.',
+      fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },
     },
     {
       nameWithOwner: 'sohamchitimali/portfolio',
       fallbackDescription:
-        'Anime × Topographic interactive developer portfolio hosted on Cloudflare Pages.',
+        'Interactive developer portfolio hosted on Cloudflare Pages.',
       fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },
     },
   ] satisfies FeaturedRepoConfig[],
 
-  /** Tech stack groups displayed on the Loadout card. */
+  /** Core technical skills aligned with resume (no Rust). */
   loadout: [
     {
       category: 'LANGUAGES',
       jp: '言語',
-      items: ['TypeScript', 'JavaScript', 'Java', 'Python', 'SQL'],
+      items: ['Python', 'TypeScript', 'JavaScript', 'Java', 'SQL'],
     },
     {
-      category: 'FRONTEND',
-      jp: 'フロント',
-      items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'HTML/CSS'],
+      category: 'WEB & DATA',
+      jp: 'ウェブ',
+      items: [
+        'React',
+        'Node.js',
+        'FastAPI',
+        'Spring Boot',
+        'PostgreSQL',
+        'MongoDB',
+        'Convex',
+      ],
     },
     {
-      category: 'BACKEND & AI',
-      jp: 'バックエンド',
-      items: ['Node.js', 'Express', 'Spring Boot', 'FastAPI', 'AWS Bedrock'],
+      category: 'GENAI & ML',
+      jp: '生成AI',
+      items: [
+        'RAG',
+        'Google ADK',
+        'Langfuse',
+        'AWS Bedrock',
+        'Gemini API',
+        'ChromaDB',
+        'NLP',
+      ],
     },
     {
-      category: 'DATA & CLOUD',
+      category: 'CLOUD & OPS',
       jp: 'インフラ',
-      items: ['PostgreSQL', 'MongoDB', 'Meilisearch', 'Cloudflare', 'Docker'],
+      items: ['GCP (GKE)', 'AWS', 'Docker', 'CI/CD', 'Linux', 'Git'],
     },
   ],
 } as const

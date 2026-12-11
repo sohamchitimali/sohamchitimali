@@ -11,6 +11,8 @@ export type TopoOptions = {
   strokeWidth?: number
   /** Horizontal offset applied to elevation peaks (useful to frame text on the left). */
   peakBiasX?: number
+  /** Enable SMIL traveling flow animation along contour isolines. */
+  animated?: boolean
 }
 
 type Segment = {
@@ -22,7 +24,8 @@ type Segment = {
 
 /**
  * Generates deterministic, smooth cartographic contour lines via marching squares
- * over a multi-octave trigonometric elevation field.
+ * over a multi-octave trigonometric elevation field, with optional SMIL dash-flow
+ * animations so topographic lines drift across the card background.
  */
 export function renderTopographicPaths(options: TopoOptions): string {
   const {
@@ -37,6 +40,7 @@ export function renderTopographicPaths(options: TopoOptions): string {
     baseOpacity = 0.11,
     strokeWidth = 1,
     peakBiasX = 0.72,
+    animated = true,
   } = options
 
   const field = buildElevationField({ width, height, cols, rows, seed, peakBiasX })
@@ -65,17 +69,34 @@ export function renderTopographicPaths(options: TopoOptions): string {
 
     const isAccent = l === Math.ceil(levels * 0.65) || l === levels - 1
     const color = isAccent ? accentStroke : stroke
-    const opacity = round(baseOpacity * (isAccent ? 1.35 : 0.7 + t * 0.55), 3)
-    const sw = isAccent ? round(strokeWidth * 1.25, 2) : strokeWidth
+    const opacity = round(baseOpacity * (isAccent ? 1.3 : 0.72 + t * 0.52), 3)
+    const sw = isAccent ? round(strokeWidth * 1.2, 2) : strokeWidth
 
     const d = polylines
       .map((line) => polylineToSmoothPath(line))
       .filter(Boolean)
       .join(' ')
 
-    if (d) {
+    if (!d) continue
+
+    // Static base contour line
+    paths.push(
+      `<path d="${d}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-opacity="${opacity}" stroke-linecap="round" stroke-linejoin="round" />`,
+    )
+
+    // Traveling luminous contour pulse along alternating elevation bands
+    if (animated && (l % 2 === 0 || isAccent)) {
+      const dashLen = width > 500 ? 34 : 22
+      const gapLen = width > 500 ? 78 : 54
+      const cycle = dashLen + gapLen
+      const dir = l % 4 === 0 ? -1 : 1
+      const dur = 8 + (l % 4) * 2.5
+      const pulseOpacity = round(Math.min(0.45, opacity * 2.15), 3)
+
       paths.push(
-        `<path d="${d}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-opacity="${opacity}" stroke-linecap="round" stroke-linejoin="round" />`,
+        `<path d="${d}" fill="none" stroke="${color}" stroke-width="${round(sw * 1.35, 2)}" stroke-opacity="${pulseOpacity}" stroke-dasharray="${dashLen} ${gapLen}" stroke-linecap="round" stroke-linejoin="round">` +
+          `<animate attributeName="stroke-dashoffset" from="0" to="${dir * cycle}" dur="${dur}s" repeatCount="indefinite" />` +
+          `</path>`,
       )
     }
   }
@@ -100,7 +121,6 @@ function buildElevationField(options: {
     for (let c = 0; c <= cols; c += 1) {
       const nx = c / cols
 
-      // Two main mountain ridges + subtle harmonic ripples
       const dx1 = nx - peakBiasX
       const dy1 = ny - 0.48
       const ridge1 = Math.exp(-(dx1 * dx1 * 6.5 + dy1 * dy1 * 9.5))
@@ -235,7 +255,6 @@ function stitchSegments(segments: Segment[]): { x: number; y: number }[][] {
       { x: first.x2, y: first.y2 },
     ]
 
-    // Extend forward
     while (true) {
       const tail = chain[chain.length - 1]
       const nextIdx = findUnused(adjacency.get(key(tail.x, tail.y)), used)
@@ -246,7 +265,6 @@ function stitchSegments(segments: Segment[]): { x: number; y: number }[][] {
       chain.push(matchesStart ? { x: seg.x2, y: seg.y2 } : { x: seg.x1, y: seg.y1 })
     }
 
-    // Extend backward
     while (true) {
       const head = chain[0]
       const prevIdx = findUnused(adjacency.get(key(head.x, head.y)), used)

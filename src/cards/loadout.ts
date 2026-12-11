@@ -19,7 +19,6 @@ export function renderLoadout(): string {
   let y = START_Y
 
   for (const group of PROFILE_CONFIG.loadout) {
-    // Category label on the left
     body.push(
       svgText({
         content: group.category,
@@ -33,10 +32,9 @@ export function renderLoadout(): string {
       }),
     )
 
-    // Chamfered pill badges across the row
-    let pillX = 148
+    let pillX = 142
     for (const item of group.items) {
-      const pillW = Math.max(66, item.length * 7.6 + 22)
+      const pillW = Math.max(58, Math.round(item.length * 7.4 + 18))
       const pillPath = chamferedRectPath(pillX, y - 2, pillW, 22, 5)
       body.push(
         `<path d="${pillPath}" fill="${COLORS.surface}" stroke="${COLORS.accentAlt}" stroke-opacity="0.32" stroke-width="1" />`,
@@ -44,7 +42,7 @@ export function renderLoadout(): string {
       body.push(
         `<text x="${pillX + pillW / 2}" y="${y + 12.5}" fill="${COLORS.value}" font-family="${FONTS.mono}" font-size="11" text-anchor="middle">${escapeXml(item)}</text>`,
       )
-      pillX += pillW + 10
+      pillX += pillW + 8
     }
 
     y += ROW_STEP
@@ -55,10 +53,10 @@ export function renderLoadout(): string {
     height: CARD_HEIGHT,
     title: 'loadout',
     jpTag: '技術スタック',
-    meta: 'arsenal',
+    meta: 'core stack',
     topoSeed: 29.8,
-    topoOpacity: 0.08,
-    ariaLabel: 'Technical stack and tools',
+    topoOpacity: 0.09,
+    ariaLabel: 'Core technical stack and tools',
     body: body.join('\n'),
   })
 }

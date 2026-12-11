@@ -96,14 +96,14 @@ export function renderHeader(): string {
       letterSpacing: 0.3,
     }),
     svgText({
-      content: 'EXPLORING: TOPOGRAPHY · AI SYSTEMS · ANIME-INSPIRED INTERFACES',
+      content: PROFILE_CONFIG.exploringLine,
       x: CARD_PADDING_X,
       y: TAGLINE_BASELINE_Y,
       fill: 'accentAlt',
       size: 10.5,
       font: 'mono',
       letterSpacing: 1.4,
-      opacity: 0.75,
+      opacity: 0.78,
     }),
   ]
 

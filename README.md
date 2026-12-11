@@ -8,18 +8,23 @@
   <a href="https://sohamchitimali.pages.dev">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-portfolio.svg" alt="Portfolio" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-resume.svg" alt="Download Resume PDF" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://linkedin.com/in/sohamchitimali">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-linkedin.svg" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://leetcode.com/u/sohamchitimali">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-leetcode.svg" alt="LeetCode" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.credly.com/users/sohamchitimali">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-credly.svg" alt="Credly" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:sohamchitimalipro@gmail.com">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-email.svg" alt="Email" />
   </a>
@@ -28,10 +33,11 @@
 <table>
   <tr>
     <td valign="top">
-      <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/stats.svg" alt="GitHub telemetry" width="410" />
+      <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/stats.svg" alt="GitHub telemetry" width="408" />
     </td>
+    <td width="16">&nbsp;</td>
     <td valign="top">
-      <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/languages.svg" alt="Top languages" width="410" />
+      <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/languages.svg" alt="Top languages" width="408" />
     </td>
   </tr>
 </table>
@@ -52,24 +58,26 @@
   <tr>
     <td valign="top">
       <a href="https://github.com/sohamchitimali/habition">
-        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-habition.svg" alt="habition" width="410" />
+        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-habition.svg" alt="habition" width="408" />
       </a>
     </td>
+    <td width="16">&nbsp;</td>
     <td valign="top">
       <a href="https://github.com/sohamchitimali/mindcare">
-        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-mindcare.svg" alt="mindcare" width="410" />
+        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-mindcare.svg" alt="mindcare" width="408" />
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
       <a href="https://github.com/sohamchitimali/fintalk">
-        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-fintalk.svg" alt="fintalk" width="410" />
+        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-fintalk.svg" alt="fintalk" width="408" />
       </a>
     </td>
+    <td width="16">&nbsp;</td>
     <td valign="top">
       <a href="https://github.com/sohamchitimali/portfolio">
-        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-portfolio.svg" alt="portfolio" width="410" />
+        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-portfolio.svg" alt="portfolio" width="408" />
       </a>
     </td>
   </tr>

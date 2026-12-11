@@ -101,7 +101,3 @@
 <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/loadout.svg" alt="Tech loadout" width="840" />
 
 </div>
-
-<div align="center">
-<sub>Auto-generated from live GitHub data via <a href="https://github.com/sohamchitimali/sohamchitimali/tree/main/src">src/</a> and published to the <a href="https://github.com/sohamchitimali/sohamchitimali/tree/output">output branch</a> every 6 hours.</sub>
-</div>

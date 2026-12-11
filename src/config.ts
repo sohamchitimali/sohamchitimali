@@ -25,9 +25,9 @@ export const PROFILE_CONFIG = {
     resume:
       'https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf',
     github: 'https://github.com/sohamchitimali',
-    linkedin: 'https://linkedin.com/in/sohamchitimali',
-    leetcode: 'https://leetcode.com/u/sohamchitimali',
-    credly: 'https://www.credly.com/users/sohamchitimali',
+    linkedin: 'https://www.linkedin.com/in/sohamchitimali',
+    leetcode: 'https://www.leetcode.com/sohamchitimali',
+    credly: 'https://www.credly.com/users/sohamchitimali/badges/credly',
     email: 'mailto:sohamchitimalipro@gmail.com',
   },
 

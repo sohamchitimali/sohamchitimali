@@ -13,15 +13,15 @@
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-resume.svg" alt="Download Resume PDF" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/sohamchitimali">
+  <a href="https://www.linkedin.com/in/sohamchitimali">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-linkedin.svg" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/sohamchitimali">
+  <a href="https://www.leetcode.com/sohamchitimali">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-leetcode.svg" alt="LeetCode" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.credly.com/users/sohamchitimali">
+  <a href="https://www.credly.com/users/sohamchitimali/badges/credly">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-credly.svg" alt="Credly" />
   </a>
   &nbsp;&nbsp;

@@ -21,7 +21,7 @@ export const PROFILE_CONFIG = {
 
   /** Links used for the custom SVG tiles and README. */
   links: {
-    portfolio: 'https://sohamchitimali.pages.dev',
+    portfolio: 'https://sohamchitimali.pages.dev/',
     resume:
       'https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf',
     github: 'https://github.com/sohamchitimali',
@@ -52,7 +52,7 @@ export const PROFILE_CONFIG = {
       fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },
     },
     {
-      nameWithOwner: 'sohamchitimali/portfolio',
+      nameWithOwner: 'sohamchitimali/sohamchitimali-portfolio',
       fallbackDescription:
         'Interactive developer portfolio hosted on Cloudflare Pages.',
       fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },

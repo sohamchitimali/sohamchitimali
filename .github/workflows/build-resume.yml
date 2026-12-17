@@ -44,7 +44,7 @@ jobs:
           root_file: ${{ steps.find_tex.outputs.tex_file }}
           working_directory: resume
 
-      - name: Publish resume.pdf to latest release
+      - name: Publish Soham_Chitimali_Resume.pdf to latest release
         if: steps.find_tex.outputs.found == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -52,20 +52,22 @@ jobs:
         run: |
           set -euo pipefail
           BUILT_PDF="resume/${PDF_STEM}.pdf"
+          TARGET_PDF="resume/Soham_Chitimali_Resume.pdf"
           if [ ! -f "$BUILT_PDF" ]; then
             echo "Expected compiled PDF not found at $BUILT_PDF"
             exit 1
           fi
 
-          if [ "$BUILT_PDF" != "resume/resume.pdf" ]; then
-            mv "$BUILT_PDF" resume/resume.pdf
+          if [ "$BUILT_PDF" != "$TARGET_PDF" ]; then
+            mv "$BUILT_PDF" "$TARGET_PDF"
           fi
 
           TAG="resume"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" resume/resume.pdf --clobber
+            gh release upload "$TAG" "$TARGET_PDF" --clobber
+            gh release delete-asset "$TAG" resume.pdf --yes >/dev/null 2>&1 || true
           else
-            gh release create "$TAG" resume/resume.pdf \
+            gh release create "$TAG" "$TARGET_PDF" \
               --title "Resume" \
               --notes "Auto-compiled from LaTeX source in resume/"
           fi

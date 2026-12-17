@@ -9,7 +9,7 @@
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-portfolio.svg" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf">
+  <a href="https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/Soham_Chitimali_Resume.pdf">
     <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/btn-resume.svg" alt="Download Resume PDF" />
   </a>
   &nbsp;&nbsp;

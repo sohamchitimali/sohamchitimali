@@ -23,7 +23,7 @@ export const PROFILE_CONFIG = {
   links: {
     portfolio: 'https://sohamchitimali.pages.dev/',
     resume:
-      'https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/resume.pdf',
+      'https://github.com/sohamchitimali/sohamchitimali/releases/latest/download/Soham_Chitimali_Resume.pdf',
     github: 'https://github.com/sohamchitimali',
     linkedin: 'https://www.linkedin.com/in/sohamchitimali',
     leetcode: 'https://www.leetcode.com/sohamchitimali',

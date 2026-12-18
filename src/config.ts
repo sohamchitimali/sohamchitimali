@@ -52,7 +52,7 @@ export const PROFILE_CONFIG = {
       fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },
     },
     {
-      nameWithOwner: 'sohamchitimali/sohamchitimali-portfolio',
+      nameWithOwner: 'sohamchitimali/portfolio',
       fallbackDescription:
         'Interactive developer portfolio hosted on Cloudflare Pages.',
       fallbackLanguage: { name: 'TypeScript', color: '#3178c6' },

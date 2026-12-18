@@ -1,0 +1,161 @@
+\documentclass{resume}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\usepackage{hyperref}
+\usepackage{amsmath} 
+
+\name{SOHAM CHITIMALI} 
+\address{{\href{mailto:sohamchitimalipro@gmail.com}{sohamchitimalipro@gmail.com}} \\
+\href{https://www.linkedin.com/in/sohamchitimali}{linkedin} \\ \href{https://www.leetcode.com/sohamchitimali}{leetcode} \\ 
+\href{https://www.credly.com/users/sohamchitimali/badges/credly}{credly} \\
+\href{https://sohamchitimali.pages.dev/}{portfolio} \\
+\href{tel:+447463304787}{+44 7463 304787} \\
+\hypertarget{loc}{}\hyperlink{loc}{london}}
+
+\begin{document}
+
+    %----------------------------------------------------------------------------------------
+    %    EDUCATION
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{Education}
+    {\bf Bachelor of Computer Science Engineering} -- CVR College of Engineering -- CGPA: 8.9/10.0 \hfill
+    {2026}
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % SKILLS AND COMPETENCIES
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{SKILLS AND COMPETENCIES}
+
+    \begin{tabular}{ @{} >{\bfseries}l @{\hspace{3ex}} p{17cm} }
+    Languages \& Web & Python (FastAPI, Pydantic, REST APIs, Pytest), SQL (PostgreSQL, MySQL, PL/SQL),
+    TypeScript, JavaScript, React, Node.js, Java (Spring Boot), MongoDB, ConvexDB \\[0.15em]
+    GenAI, Agents \& Evals & Google ADK (Multi-Agent Orchestration), Gemini Enterprise, MCP (Model Context
+    Protocol), RAG Pipelines, Vector Search (ChromaDB, BGE Reranker), Function Calling, Structured Outputs,
+    Vertex AI Eval, DeepEval, RAGAS, Promptfoo, Langfuse, OpenTelemetry, Guardrails, Ollama, AWS Bedrock,
+    Gemini API, Claude Code \\[0.15em]
+    MLOps, Data \& Cloud & GCP (Compute Engine/GCE, BigQuery, Cloud Spanner, GKE, Cloud Load Balancing, IAM),
+    Apache Spark, Looker, MLflow (Tracking \& Registry), vLLM, scikit-learn, Pandas, NumPy, Docker, CI/CD,
+    Linux, Git
+    \end{tabular}
+
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % EXPERIENCE
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{Experience}
+
+    \textbf{Hitachi Digital Services (GlobalLogic)} \hfill Hyderabad, Offline \\
+    \textit{Java Software Engineer Trainee \& Forward Deployed Engineer Trainee} \hfill June 2026 -- Present
+    \begin{itemize}
+        \item Engineered an end-to-end grounded \textbf{Python RAG pipeline} (code \& \textbf{Langflow}) using
+        custom \texttt{MetadataEnricher}, semantic chunking, \textbf{Ollama} embeddings, \textbf{ChromaDB},
+        \texttt{MetadataFilter}, and \textbf{BGEReranker} feeding local \textbf{IBM Granite 3.1 MoE 1.5B};
+        evaluated retrieval precision, faithfulness, and hallucination resistance via \textbf{RAGAS},
+        \textbf{DeepEval}, and \textbf{Promptfoo} gates.
+        \item Selected for the \textbf{Forward Deployed Engineer (FDE)} cohort (out of \textbf{120+ interns});
+        built stateful \textbf{Python} multi-agent workflows with \textbf{Google ADK}, \textbf{Gemini Enterprise},
+        \textbf{MCP} connectors, parallel execution, \textbf{structured outputs}, human-in-the-loop (HITL)
+        verification, and \textbf{Langfuse / OpenTelemetry} tracing.
+        \item Built \textbf{MLOps} \& \textbf{CI/CD} pipelines (\textbf{Docker}, \textbf{MLflow} experiment
+        tracking \& model registry, \textbf{Vertex AI Eval} gates, \textbf{vLLM} serving) optimizing
+        latency, caching, and token cost while enforcing \textbf{AI security guardrails} (IAM, PII,
+        prompt-injection defense) from PoC to production handover.
+        \item Completed hands-on \textbf{GCP} \& data-engineering workflows across \textbf{Compute Engine
+        (GCE)}, \textbf{GKE}, \textbf{Cloud Load Balancing}, \textbf{BigQuery}, \textbf{Cloud Spanner},
+        \textbf{Apache Spark}, and \textbf{Looker} alongside FDE client discovery, stakeholder mapping, and
+        RAG-vs-agent architecture reviews during the 6-week \textbf{FDE Residency}.
+    \end{itemize}
+
+    \textbf{Viswam.AI, Summer of AI Intern} \hfill IIIT Hyderabad, India (Remote/Offline) \\
+    \textit{Intern} \hfill June 2025 -- August 2025
+    \begin{itemize}
+        \item Built \textbf{Meme Ruchulu}, a full-stack web platform using \textbf{Python (FastAPI, Pydantic)},
+        \textbf{React/TypeScript}, \textbf{Supabase (PostgreSQL)}, and \textbf{Gemini API}, designing RESTful
+        APIs, schema validation, and database workflows for community meme creation and dataset ingestion.
+        
+        \item Performed data cleaning, preprocessing, and exploratory analysis on multilingual \textbf{Indic
+        corpora} using \textbf{Python (Pandas, NumPy)}, and assisted in fine-tuning and evaluating small
+        language models across open-source \textbf{Git/Linux} workflows. \hfill \href{https://github.com/sohamchitimali/memeruchulu}{GitHub}
+        \href{https://memeruchulu.netlify.app/}{(Live Demo)}
+    \end{itemize}
+
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % PROJECTS
+    %----------------------------------------------------------------------------------------
+    
+    \begin{rSection}{PROJECTS}
+    
+    \textbf{Habition -- Social Habit, Accountability \& Compliance-Grade Backend Platform} \hfill
+    \href{https://github.com/sohamchitimali/gl-spark-habition}{GitHub} (\href{https://habition.pages.dev}{Live Demo})
+    
+    \begin{itemize}
+        \item Architected a 6-service \textbf{Java 21 / Spring Boot 3.5} microservices platform
+        (\texttt{ApiGateway}, \texttt{EurekaServer}, \texttt{AuthService}, \texttt{HabitService},
+        \texttt{GroupService}, \texttt{NotificationService}) using reactive \textbf{Spring Cloud Gateway}
+        (WebFlux \texttt{GlobalFilter} + \textbf{JJWT} propagation), \textbf{OpenFeign} RPCs, multi-schema
+        \textbf{PostgreSQL}, and \textbf{Docker}.
+    
+        \item Engineered crash-proof async pipelines via a \textbf{Transactional Outbox} (\texttt{JobOutbox},
+        \texttt{EmailOutbox}) paired with \textbf{JobRunr}, PostgreSQL \texttt{FOR UPDATE SKIP LOCKED},
+        exponential backoff + \texttt{DEAD\_LETTER} routing, pessimistic/optimistic locking, and
+        \textbf{Resilience4j} circuit breakers (degrading \textbf{Meilisearch} to SQL + Jaccard/Haversine
+        re-ranking and \textbf{Gemini} to a rule-based fallback).
+    
+        \item Implemented \textbf{O(1)} rolling-sum analytics, DST-safe \texttt{ZonedDateTime} scheduling,
+        \textbf{BCrypt/HMAC-SHA256} auth, \textbf{JUnit 5/Mockito/AssertJ} tests, and \textbf{JVM} tuning
+        (\texttt{SerialGC}, \texttt{TieredStopAtLevel=1}, \texttt{-Xss256k}) to fit all 6 services inside a
+        \textbf{512\,MB} container.
+    \end{itemize}
+    
+    \textbf{FinTalk -- Voice-Driven Multilingual Financial Assistance AI Platform}
+    \begin{itemize}
+        \item Architected a full-stack multilingual fintech assistant using \textbf{React (TypeScript)}, \textbf{Node.js/Express}, \textbf{Python (FastAPI)}, and \textbf{AWS} (\textbf{Bedrock Agents \& Knowledge Bases}, \textbf{Textract}, \textbf{S3}), orchestrating specialized agents for financial Q\&A, natural-language budget mutations via \textbf{structured JSON state parsing}, and automated \textbf{KYC OCR extraction} (Aadhaar/PAN) with S3-backed KB ingestion.
+        \item Engineered a \textbf{23-language} (English + 22 Indic) voice pipeline combining client-side \textbf{16\,kHz PCM WAV} recording, \textbf{FFmpeg} transcoding, and two stage ASR routing using \textbf{OpenAI Whisper} for log-mel language identification and English transcription, dynamically routing Indic speech to \textbf{AI4Bharat IndicConformer-600M (NVIDIA NeMo RNNT/CTC)} with cached \textbf{TTS playback} and live \textbf{Recharts} budget dashboards.
+    \end{itemize}
+
+    \textbf{MindCare -- AI Mental Health Tracking App} \hfill
+    \href{https://github.com/sohamchitimali/mindcare}{GitHub}
+    \href{https://kalravhealth.netlify.app/}{(Live Demo)}
+    \begin{itemize}
+        \item Built an end-to-end \textbf{Python NLP pipeline} (\textbf{Flask}, \textbf{spaCy}, \textbf{NLTK VADER}) training a custom Named Entity Recognition (\textbf{NER}) model across 50 epochs to extract \texttt{MENTAL\_HEALTH\_CONCERN} entities, evaluate \textbf{Precision/Recall/F1} via \textbf{scikit-learn} on an 80/20 split, and classify \textbf{39 concern categories} with negation-aware regex normalization.
+        \item Engineered a composite \textbf{mood and risk-scoring model} combining VADER sentiment polarity, 1--10 concern intensity weights, 5 emotion lexicons, and crisis regex triggers (\texttt{self\_harm}, \texttt{panic\_episode}) to automate high-intensity clinical alerts (\(\text{score} \ge 8\)).
+        \item Designed time-series trend aggregations and visual reports (\textbf{Matplotlib}, \textbf{Chart.js}, PDF export) backed by \textbf{Gemini API} session summaries, \textbf{React}, and \textbf{Convex} (9 indexed tables), collaborating with psychiatrists and therapists to translate NLP outputs into actionable dashboards.
+    \end{itemize}
+
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % CERTIFICATIONS
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{CERTIFICATIONS/ACHIEVEMENTS}
+
+    \textbf{GL Certified AI Professional}: AI 205: AI for Managers \& AI 206: AI for Executive Leadership \& AI 201: AI Professional - Data Science \\
+    \textbf{Google Cloud Career Launchpad -- Generative AI Track} (Google Cloud, Jun 2025 -- ID: ZZoC7i3F) \\
+    \textbf{Generative AI \& AI-ML Virtual Internships} (10 Weeks Each, Grade A -- AICTE--EduSkills / Google
+    Cloud \& Google for Developers, 2024) \\
+    \textbf{Anthropic Certifications}: Claude Certified Architect -- Professional \& Claude Certified Developer -- Professional \& Claude Certified Associate -- Foundations.
+    \textbf{Oracle Academy} - Database Design, SQL \& PL/SQL (Completion, 2024).
+    \\\hfill
+    
+    \textbf{SIH (2024)}: INCOIS ship routing (RRT*, Hybrid A*, MOPBD*, CBS-D*), top 50/100+ teams 
+    \href{https://youtu.be/EkTDDw3ZN8g}{(Video)}
+    \href{https://traffic-artwork-88.ezihost.net}{(PPT)};
+    \textbf{VNR Hackathon (Jan 2025)}: BrandBoost creator marketplace, top 15/60+
+    \href{https://brandboostshine.netlify.app/}{(Live)};
+    \textbf{Google Solutions Challenge (Feb 2025)}: MindCare AI app, Certificate of Merit
+    \href{https://kalravhealth.netlify.app/}{(Live)}
+
+    %---------------------------------------------------------------------------------------- \textbf{Ideathon 2.0 (Aug 2025)}: MindCare pitch, financial projections \& roadmap, 2nd Place (Rs.~2000).
+    %----------------------------------------------------------------------------------------
+    
+    \end{rSection}
+    
+    \end{document}

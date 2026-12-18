@@ -76,8 +76,8 @@
     </td>
     <td width="16">&nbsp;</td>
     <td valign="top">
-      <a href="https://github.com/sohamchitimali/sohamchitimali-portfolio">
-        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-sohamchitimali-portfolio.svg" alt="sohamchitimali-portfolio" width="408" />
+      <a href="https://github.com/sohamchitimali/portfolio">
+        <img src="https://raw.githubusercontent.com/sohamchitimali/sohamchitimali/output/pin-portfolio.svg" alt="portfolio" width="408" />
       </a>
     </td>
   </tr>
@@ -92,7 +92,7 @@
     <li><b><a href="https://github.com/sohamchitimali/habition">Habition</a></b> — 6-service Java 21 / Spring Boot 3.5 microservices platform with reactive Spring Cloud Gateway, Transactional Outbox + JobRunr async pipelines, Resilience4j circuit breakers, PostgreSQL, and Meilisearch geo/similarity discovery.</li>
     <li><b><a href="https://github.com/sohamchitimali/mindcare">MindCare</a></b> — End-to-end Python NLP platform (Flask, spaCy custom NER, NLTK VADER risk scoring) paired with Gemini API session summaries, React, and Convex time-series clinical trend dashboards.</li>
     <li><b><a href="https://github.com/sohamchitimali/fintalk">FinTalk</a></b> — 23-language voice-first financial assistant combining React + TypeScript, Node/Express, FastAPI, OpenAI Whisper + AI4Bharat IndicConformer-600M, and AWS Bedrock Agents, Knowledge Bases, Textract &amp; S3.</li>
-    <li><b><a href="https://github.com/sohamchitimali/sohamchitimali-portfolio">Portfolio</a></b> — Interactive developer portfolio hosted on Cloudflare Pages (<a href="https://sohamchitimali.pages.dev/">sohamchitimali.pages.dev</a>).</li>
+    <li><b><a href="https://github.com/sohamchitimali/portfolio">Portfolio</a></b> — Interactive developer portfolio hosted on Cloudflare Pages (<a href="https://sohamchitimali.pages.dev/">sohamchitimali.pages.dev</a>).</li>
   </ul>
 </details>
 

@@ -1,0 +1,166 @@
+\documentclass{resume}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{tabularx}
+
+\name{SOHAM CHITIMALI}
+\address{{\href{mailto:sohamchitimalipro@gmail.com}{sohamchitimalipro@gmail.com}} \\
+\href{https://www.linkedin.com/in/sohamchitimali}{linkedin} \\ \href{https://github.com/sohamchitimali}{github} \\
+\href{https://www.leetcode.com/sohamchitimali}{leetcode} \\
+\href{https://www.credly.com/users/sohamchitimali/badges/credly}{credly} \\
+\href{https://sohamchitimali.pages.dev/}{portfolio} \\
+\href{tel:+447463304787}{+44 7463 304787} \\
+\hypertarget{loc}{}\hyperlink{loc}{london}}
+
+\begin{document}
+
+    %----------------------------------------------------------------------------------------
+    %    EDUCATION
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{Education}
+    {\bf Bachelor of Computer Science Engineering} -- CVR College of Engineering -- CGPA: 8.9/10.0 \hfill
+    {2026}
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % SKILLS AND COMPETENCIES
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{SKILLS AND COMPETENCIES}
+
+    \begin{tabularx}{\textwidth}{ @{} >{\bfseries}l @{\hspace{2.5ex}} X @{} }
+    Product \& Strategy & Product Discovery, User Interviews \& Validation, Competitive Benchmarking, PRDs \&
+    User Stories, MVP Scoping \& Feature Cuts, Build vs.\ Buy Trade-Offs, RICE / MoSCoW Prioritization,
+    North Star Metrics, Stakeholder Alignment \\[0.15em]
+    Analytics, UX \& Agile & Funnel \& Cohort Analysis, Experimentation / A-B Testing, SQL (PostgreSQL, BigQuery,
+    MySQL), User Journey Mapping, Wireframing (Whimsical, Figma), AI Evals (Precision, Recall, F1, Faithfulness),
+    Agile / Scrum (Jira, Confluence) \\[0.15em]
+    AI \& Technical Stack & Gemini Enterprise, Google ADK, AWS Bedrock, RAG \& Multi-Agent Guardrails, Python
+    (FastAPI, Pandas, scikit-learn), TypeScript, React, Convex, Spring Boot, Git / CI-CD
+    \end{tabularx}
+
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % EXPERIENCE
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{Experience}
+
+    \textbf{Hitachi Digital Services (GlobalLogic)} \hfill Hyderabad, Offline \\
+    \textit{Forward Deployed Engineer Trainee \& Product Pod Lead} \hfill June 2026 -- Present
+    \begin{itemize}
+        \item Co-designed and authored the functional PRD and full user journey for \textbf{LearnVerse} (3D experiential
+        learning capstone in a \textbf{7-person FDE pod}), scoping MVP delivery to 1 live \textbf{Cloud World} across
+        3 skill levels (\textit{Basic--Advanced}) with simulated cloud labs that eliminate live provisioning cost,
+        pitched with a 3-phase pilot roadmap to \textbf{L\&D leadership (VP, AVP, and Senior Managers)}.
+        \item Defined strict \textbf{AI guardrails and non-spoiler specs} for \textbf{Genie}, the platform's persistent
+        context-aware tutor (injecting classroom, terminal output, and mission state while capping Missions at 1--2
+        progressive hints, blocking off-topic prompts, and keeping quiz/lab scoring 100\% deterministic).
+        \item Led a \textbf{5-person pod} (selected from \textbf{120+ interns}) to ship \textbf{Training Pulse} on
+        \textbf{Gemini Enterprise}; interviewed \textbf{\textasciitilde 10 L\&D specialists and 4--5 education
+        consultants}, ruled out generic built-in agents (\textit{Build vs.\ Configure} audit), and prioritized a
+        1-week MVP across \textbf{4 personas} (\textbf{Prompt Template Library}, \textbf{Explainable Evidence Cards},
+        \textbf{Visual Learning Journeys}).
+        \item Executed FDE discovery and production-readiness workflows (\textit{Stakeholder Mapping}, \textit{RAG
+        vs.\ Agent} decisions, HITL gates, and grounding evaluation via \textbf{RAGAS / DeepEval / Langfuse}) on
+        \textbf{Python RAG} and \textbf{Google ADK} deliverables.
+    \end{itemize}
+
+    \textbf{Viswam.AI, Summer of AI Intern} \hfill IIIT Hyderabad, India (Remote/Offline) \\
+    \textit{Product \& Data Engineering Intern} \hfill June 2025 -- August 2025
+    \begin{itemize}
+        \item Defined REST API contracts, database schemas, and acceptance checks for \textbf{Meme Ruchulu}
+        (\textbf{React/TypeScript}, \textbf{FastAPI}, \textbf{Supabase}, \textbf{Gemini API}), while leading corpus
+        cleaning and quality benchmarking on multilingual \textbf{Indic datasets} (\textbf{Pandas}, \textbf{NumPy})
+        for small language model evaluation. \hfill
+        \href{https://github.com/sohamchitimali/memeruchulu}{GitHub}
+        \href{https://memeruchulu.netlify.app/}{(Live Demo)}
+    \end{itemize}
+
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % PRODUCT CASE STUDIES & LEADERSHIP
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{PRODUCT CASE STUDIES \& LEADERSHIP}
+
+    \textbf{MindCare -- AI Mental Health Continuity Platform (Product Owner \& Solo Lead)} \hfill
+    \href{https://github.com/sohamchitimali/mindcare}{GitHub}
+    \href{https://kalravhealth.netlify.app/}{(Live Demo)}
+    \begin{itemize}
+        \item Conducted discovery across \textbf{university Humanities counselors} and clinicians in the \textbf{UK
+        and India} (including \textbf{Dr.\ Bala Raju}, MRCPsych with 30+ yrs NHS psychiatry \& healthtech
+        experience, and \textbf{Dr.\ Dharaneedhar Pustakaala}, MD Psychiatry); analyzed \textbf{9 SaaS competitors}
+        to target a dual \textbf{D2C (ages 18--25)} / \textbf{B2B (clinics)} \textbf{relationship-first continuity}
+        wedge.
+        \item Killed the initial single-bot MVP after feedback showed generic chat overwhelmed doctors with transcripts;
+        pivoted to \textbf{domain-routed agent contexts}, gamified daily check-in streaks, behavioral correlations
+        (sleep-to-mood alerts for doctors and family), and \textbf{60-second briefs} (\textbf{React},
+        \textbf{Convex}, \textbf{Gemini Live API}).
+        \item Translated clinician trust constraints into negation-aware scoring across \textbf{39 concern categories}
+        and held-out NER validation (\textbf{Precision, Recall, and F1 = 0.987} on 398 test samples from a
+        1,989-row 80/20 split), winning \textbf{Top 5/25} (Google Solutions Challenge) and \textbf{2nd Place}
+        (Ideathon 2.0).
+    \end{itemize}
+
+    \vspace{0.25em}
+    \textbf{Dynamic Ship Routing (DSR) -- Smart India Hackathon 2024 (Discovery \& Strategy | AlphaCoders)}
+    \hfill
+    \href{https://youtu.be/EkTDDw3ZN8g}{(Video)}
+    \href{https://drive.google.com/file/d/1oWc64mScmRfTNWhsZRDQz5Nu_hNvJgvE/view?usp=sharing}{(PPT)}
+    \begin{itemize}
+        \item Executed \textbf{250+ cold LinkedIn outreach attempts} and interviewed \textbf{5 marine engineers across
+        commercial shipping fleets}, uncovering unmodeled operational factors: \textbf{hull fatigue, vessel age, engine
+        efficiency, weight/draft, cargo climate sensitivity, piracy zones, and canal tolls}.
+        \item Designed vessel-specific cost profiles trading off \textbf{fuel, time, hull fatigue, and collision safety}
+        over INCOIS feeds using variable-resolution grids (dense coasts vs.\ coarse open sea) and hybrid routing
+        (\textbf{RRT* Smart} $\to$ \textbf{Hybrid A*} $\to$ \textbf{CBS-D*} / \textbf{MOPBD*}), reaching
+        \textbf{Top 50/100+} (\textbf{PS-1658}).
+    \end{itemize}
+
+    \vspace{0.25em}
+    \textbf{Habition -- Gamified Social Habit \& Accountability Platform (B2C Growth)} \hfill
+    \href{https://github.com/sohamchitimali/gl-spark-habition}{GitHub}
+    (\href{https://habition.pages.dev}{Live Demo})
+    \begin{itemize}
+        \item Engineered retention and acquisition loops combining daily completion streaks, virtual coins, time-bound
+        group competitions, and hybrid interest-plus-location discovery (\textbf{Meilisearch} + Jaccard/Haversine
+        re-ranking with graceful SQL fallbacks).
+    \end{itemize}
+
+    \vspace{0.25em}
+    \textbf{FinTalk -- 23-Language Voice Financial Assistant (Accessibility \& AI UX)} \hfill
+    \href{https://github.com/sohamchitimali/fintalk}{GitHub}
+    \begin{itemize}
+        \item Removed literacy barriers across \textbf{23 languages} (English + 22 Indic) with voice capture
+        (\textbf{Whisper}, \textbf{IndicConformer-600M}, \textbf{Indic Parler-TTS}), automated \textbf{KYC OCR}
+        (\textbf{AWS Textract / Bedrock}), and vernacular WhatsApp loan summaries.
+    \end{itemize}
+
+    \end{rSection}
+
+    %----------------------------------------------------------------------------------------
+    % CERTIFICATIONS / ACHIEVEMENTS
+    %----------------------------------------------------------------------------------------
+
+    \begin{rSection}{CERTIFICATIONS \& HONORS}
+
+    \textbf{Anthropic}: Claude Certified Architect, Developer \& Foundations;
+    \textbf{GL Certified AI Professional} (Data Science, AI for Managers \& Executive Leadership);
+    \textbf{Google Cloud}: GenAI Launchpad \& Virtual Internships (Grade A);
+    \textbf{Oracle Academy}: DB Design, SQL \& PL/SQL.
+
+    \textbf{Google Solutions Challenge (2025)}: MindCare, Top 5/25;
+    \textbf{Ideathon 2.0 (2025)}: MindCare, 2nd Place;
+    \textbf{SIH (2024)}: Ship Routing, Top 50/100+;
+    \textbf{Nasscom GenAI (2025)}: Basho AI, Top 15/110+;
+    \textbf{VNR Hackathon (2025)}: BrandBoost, Top 15/60+.
+
+    \end{rSection}
+
+\end{document}

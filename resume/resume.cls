@@ -13,7 +13,7 @@
 \LoadClass[9pt,letterpaper]{extarticle}
 
 \RequirePackage{fix-cm}
-\RequirePackage[fontsize=10pt]{fontsize}
+\RequirePackage[fontsize=10.2pt]{fontsize}
 
 \usepackage[parfill]{parskip}
 \usepackage{array}

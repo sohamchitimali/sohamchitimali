@@ -13,7 +13,7 @@
 \LoadClass[9pt,letterpaper]{extarticle}
 
 \RequirePackage{fix-cm}
-\RequirePackage[fontsize=8.7pt]{fontsize}
+\RequirePackage[fontsize=10pt]{fontsize}
 
 \usepackage[parfill]{parskip}
 \usepackage{array}
@@ -22,8 +22,8 @@
 \usepackage[
     left=0.15in,
     right=0.25in,
-    top=0.05in,
-    bottom=0.20in
+    top=0.10in,
+    bottom=0.05in
 ]{geometry}
 
 \usepackage{hyperref}
